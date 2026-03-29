@@ -91,7 +91,7 @@ export class SsoService {
   //       if (data['success'] && data['token']) {
   //         that.tiledeskToken = data['token'];
   //         that.createCompleteUser(data['user']);
-  //         this.checkAndSetInStorageTiledeskToken(that.tiledeskToken)
+  //         this.checkAndSetInStorageVertifyToken(that.tiledeskToken)
   //         this.BS_IsONLINE.next(true)
   //         resolve(data)
   //       }

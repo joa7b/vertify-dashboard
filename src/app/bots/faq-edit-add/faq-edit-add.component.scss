@@ -247,8 +247,8 @@ input#intent-name {
   input#intent-name {
     font-size: 16px;
     border: 0px !important;
-    background-image: linear-gradient(#3ea9f5, #3ea9f5), linear-gradient(#d2d2d2, #d2d2d2);
-    //border-bottom: 2px solid #3ea9f5!important;
+    background-image: linear-gradient(#8234e6, #8234e6), linear-gradient(#d2d2d2, #d2d2d2);
+    //border-bottom: 2px solid #8234e6!important;
   }
 }
 
@@ -308,11 +308,11 @@ input#intent-name {
   transition: all 0.3s ease-in 0s;
 }
 .nw-onoffswitch-checkbox:checked + .nw-onoffswitch-label {
-  background-color: #3ea9f5;
+  background-color: #8234e6;
 }
 .nw-onoffswitch-checkbox:checked + .nw-onoffswitch-label,
 .nw-onoffswitch-checkbox:checked + .nw-onoffswitch-label:before {
-  border-color: #3ea9f5;
+  border-color: #8234e6;
 }
 .nw-onoffswitch-checkbox:checked + .nw-onoffswitch-label:before {
   right: 0px;

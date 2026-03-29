@@ -156,8 +156,8 @@ export class FooterComponent implements OnInit {
   }
 
 
-  goToTiledeskGithub() {
-    const url = 'https://github.com/Tiledesk';
+  goToVertifyGithub() {
+    const url = 'https://github.com/Vertify';
     window.open(url, '_blank');
   }
 }

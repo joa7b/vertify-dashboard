@@ -2099,7 +2099,7 @@ button.buttonRounded:hover {
   // font-size: 18px;
   font-size: 18px;
   margin-top: 10px;
-  // border-bottom: 2px solid #3ea9f5; // decommenta queto se usi senza icona
+  // border-bottom: 2px solid #8234e6; // decommenta queto se usi senza icona
   margin-left: 45px; // commenta queto se usi senza icona
 }
 
@@ -2385,12 +2385,12 @@ button.buttonRounded:hover {
 }
 
 .nw-onoffswitch-checkbox:checked+.nw-onoffswitch-label {
-  background-color: var(--accent-text-color); // #3ea9f5;
+  background-color: var(--accent-text-color); // #8234e6;
 }
 
 .nw-onoffswitch-checkbox:checked+.nw-onoffswitch-label,
 .nw-onoffswitch-checkbox:checked+.nw-onoffswitch-label:before {
-  border-color: var(--accent-text-color); //#3ea9f5;
+  border-color: var(--accent-text-color); //#8234e6;
 }
 
 .nw-onoffswitch-checkbox:checked+.nw-onoffswitch-label:before {
@@ -2493,7 +2493,7 @@ button.buttonRounded:hover {
 }
 
 .switch-field input:checked+label {
-  background-color: #3ea9f5;
+  background-color: #8234e6;
   box-shadow: none;
   color: #fff;
 }
@@ -2534,7 +2534,7 @@ button.buttonRounded:hover {
 }
 
 .selected-language-icon {
-  background-color: #3ea9f5;
+  background-color: #8234e6;
   color: #fff;
 }
 

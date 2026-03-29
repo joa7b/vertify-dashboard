@@ -1,7 +1,7 @@
 
 export const environment = {
   production: false,
-  remoteConfig: true,
+  remoteConfig: false,
   remoteConfigUrl: './dashboard-config.json',
   VERSION: require('../../package.json').version,
   t2y12PruGU9wUtEGzBJfolMIgK: 'PAY:T-ANA:T-ACT:T-TRI:T-GRO:T-DEP:T-OPH:T-MTL:T-DGF:T-NAT:T-CAR:T-V1L:T-PSA:T-MTT:T-SUP:T-LBS:T-APP:T-DEV:T-NOT:T-RAS:T',

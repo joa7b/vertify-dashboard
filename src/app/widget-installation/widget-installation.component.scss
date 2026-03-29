@@ -49,7 +49,7 @@
   // font-size: 18px;
   font-size: 18px;
   margin-top: 10px;
-  // border-bottom: 2px solid #3ea9f5; // decommenta queto se usi senza icona
+  // border-bottom: 2px solid #8234e6; // decommenta queto se usi senza icona
   margin-left: 45px; // commenta queto se usi senza icona
 }
 
@@ -126,7 +126,7 @@
     padding-top: 16px;
 
     svg {
-      fill: #3ea9f5;
+      fill: #8234e6;
       height: 20px;
       margin-right: 5px;
       width: 20px;
@@ -135,7 +135,7 @@
     button {
       background-color: transparent;
       border: none;
-      color: #3ea9f5;
+      color: #8234e6;
       margin: 0 0 0 4px;
       min-width: auto;
       outline: 0;
@@ -162,7 +162,7 @@
     border-radius: var(--card-border-radius);
 
     &.active {
-      border: 1px solid var(--blue-20); // #3ea9f5;
+      border: 1px solid var(--blue-20); // #8234e6;
 
       .collapsible-header {
         border: 0px;

@@ -235,18 +235,18 @@ export class AuthService {
       // })
 
       // /**
-      //  * *** WIDGET - pass data to the widget function setTiledeskWidgetUser in index.html ***
+      //  * *** WIDGET - pass data to the widget function setVertifyWidgetUser in index.html ***
       //  */
       // const _storedUser = JSON.parse(storedUser);
-      // this.logger.log('SetTiledeskWidgetUserSignin (AUTH-SERVICE) - storedUser', _storedUser)
+      // this.logger.log('SetVertifyWidgetUserSignin (AUTH-SERVICE) - storedUser', _storedUser)
       // const userFullname = _storedUser['firstname'] + ' ' + _storedUser['lastname'];
-      // this.logger.log('SetTiledeskWidgetUserSignin (AUTH-SERVICE) - userFullname', userFullname);
+      // this.logger.log('SetVertifyWidgetUserSignin (AUTH-SERVICE) - userFullname', userFullname);
       // const userEmail = _storedUser['email']
-      // this.logger.log('SetTiledeskWidgetUserSignin (AUTH-SERVICE) - userEmail', userEmail);
+      // this.logger.log('SetVertifyWidgetUserSignin (AUTH-SERVICE) - userEmail', userEmail);
       // const userId = _storedUser['_id']
-      // this.logger.log('SetTiledeskWidgetUserSignin (AUTH-SERVICE) - userId', userId);
-      // this.logger.log('SetTiledeskWidgetUserSignin (AUTH-SERVICE) - window', window);
-      // // window['setTiledeskWidgetUser'](userFullname, userEmail, userId)
+      // this.logger.log('SetVertifyWidgetUserSignin (AUTH-SERVICE) - userId', userId);
+      // this.logger.log('SetVertifyWidgetUserSignin (AUTH-SERVICE) - window', window);
+      // // window['setVertifyWidgetUser'](userFullname, userEmail, userId)
     }
   }
 
@@ -667,6 +667,11 @@ export class AuthService {
 
         // ASSIGN THE RETURNED TOKEN TO THE USER OBJECT
         user.token = jsonRes['token']
+
+        // ASSIGN ROLE (e.g. 'admin' for superadmin)
+        if (jsonRes['role']) {
+          user.role = jsonRes['role']
+        }
 
         // const userRole = 
 

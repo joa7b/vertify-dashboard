@@ -199,6 +199,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   showsNewsFeedSkeleton: boolean = true;
   custom_company_home_logo: string;
   companyLogoNoText: string;
+  faviconUrl: string;
   displayNewsAndDocumentation: string;
   projectChangedFromList: boolean;
   // list_case1 = [
@@ -309,6 +310,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
     this.company_name = brand['BRAND_NAME'];
     this.custom_company_home_logo = brand['CUSTOM_COMPANY_HOME_LOGO'];
     this.companyLogoNoText = brand['BASE_LOGO_NO_TEXT'];
+    this.faviconUrl = brand['FAVICON_URL'];
     this.displayNewsAndDocumentation = brand['display-news-and-documentation'];
     // this.logger.log('[HOME] custom_company_home_logo ', this.custom_company_home_logo)
     this.tparams = brand;
@@ -2373,7 +2375,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   //   localStorage.setItem('last_project', JSON.stringify(this.current_prjct))
   //   let baseUrl = this.CHAT_BASE_URL + '#/conversation-detail/'
   //   let url = baseUrl
-  //   const myWindow = window.open(url, '_self', 'Tiledesk - Open Source Live Chat');
+  //   const myWindow = window.open(url, '_self', 'Vertify - Open Source Live Chat');
   //   myWindow.focus();
   //   // const chatTabCount = localStorage.getItem('tabCount');
   //   // this.logger.log('[HOME] openChat chatTabCount ', chatTabCount);
@@ -2381,14 +2383,14 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   //   //   if (+chatTabCount > 0) {
   //   //     this.logger.log('[HOME] openChat chatTabCount > 0 ')
 
-  //   //     this.openWindow('Tiledesk - Open Source Live Chat', url + '?conversation_detail');
-  //   //     // this.focusWin('Tiledesk - Open Source Live Chat')
-  //   //     // window.open('Tiledesk - Open Source Live Chat', url).focus();
+  //   //     this.openWindow('Vertify - Open Source Live Chat', url + '?conversation_detail');
+  //   //     // this.focusWin('Vertify - Open Source Live Chat')
+  //   //     // window.open('Vertify - Open Source Live Chat', url).focus();
   //   //   } else if (chatTabCount && +chatTabCount === 0) {
-  //   //     this.openWindow('Tiledesk - Open Source Live Chat', url);
+  //   //     this.openWindow('Vertify - Open Source Live Chat', url);
   //   //   }
   //   // } else {
-  //   //   this.openWindow('Tiledesk - Open Source Live Chat', url);
+  //   //   this.openWindow('Vertify - Open Source Live Chat', url);
   //   // }
 
   // }
@@ -2532,7 +2534,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
     this.router.navigate(['project/' + this.projectId + '/hours']);
   }
 
-  // goToTiledeskMobileAppPage() {
+  // goToVertifyMobileAppPage() {
   //   let url = ''
   //   if (this.browserLang === 'it') {
   //     url = 'https://tiledesk.com/mobile-live-chat-android-e-iphone-apps/';
@@ -2682,7 +2684,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
 
 
   translateInstallWidget() {
-    this.translate.get('InstallTiledeskNowAndStartChatting', this.tparams)
+    this.translate.get('InstallVertifyNowAndStartChatting', this.tparams)
       .subscribe((text: string) => {
         this.installWidgetText = text;
         // this.logger.log('[HOME] + + + translateInstallWidget', text)
@@ -2957,7 +2959,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   //         });
 
   //         if (count === 0) {
-  //           // this.notify.presentModalInstallTiledeskModal()
+  //           // this.notify.presentModalInstallVertifyModal()
   //           this.logger.log('[HOME] getVisitorCounter count', count, '!!!');
 
   //         }
@@ -2965,7 +2967,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   //       } else {
   //         this.logger.log('[HOME] getVisitorCounter length : ', visitorCounter.length);
   //         this.logger.log('[HOME] getVisitorCounter VISITOR COUNTER IS O »» HAS NOT INSTALLED');
-  //         // this.notify.presentModalInstallTiledeskModal() 
+  //         // this.notify.presentModalInstallVertifyModal() 
   //         //  this.notify.showNotificationInstallWidget(`${this.installWidgetText} <span style="color:#ffffff; display: inline-block; max-width: 100%;"> Nicola </span>`, 0, 'info');
 
   //       }

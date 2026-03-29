@@ -32,6 +32,7 @@ import { McpToolsModalComponent } from './list/mcp-integration/mcp-tools-modal/m
 import { DeepseekIntegrationComponent } from './list/deepseek-integration/deepseek-integration.component';
 import { VLLMComponent } from './list/v-llm/v-llm.component';
 import { MatDialogModule } from '@angular/material/dialog';
+import { EvolutionApiIntegrationComponent } from './list/evolution-api-integration/evolution-api-integration.component';
 
 const routes: Routes = [
   { path: "", component: IntegrationsComponent},
@@ -59,7 +60,8 @@ const routes: Routes = [
     McpServerTableComponent,
     McpToolsModalComponent,
     DeepseekIntegrationComponent,
-    VLLMComponent
+    VLLMComponent,
+    EvolutionApiIntegrationComponent
   ],
   imports: [
     RouterModule.forChild(routes),

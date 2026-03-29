@@ -174,7 +174,7 @@ export class ActionWebRequest extends Action {
     constructor(){
         super();
         this.url = '';
-        this.headersString = {"Content-Type":"application/json", "Cache-Control":"no-cache", "User-Agent":"TiledeskBotRuntime", "Accept":"*/*"};
+        this.headersString = {"Content-Type":"application/json", "Cache-Control":"no-cache", "User-Agent":"VertifyBotRuntime", "Accept":"*/*"};
         this.jsonBody = JSON.stringify({});
         this.assignTo = '';
         this.assignments = {};

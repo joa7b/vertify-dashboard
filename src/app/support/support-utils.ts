@@ -17,7 +17,7 @@ export var INFO_MENU_ITEMS: Array<{ key: string, label: string, icon: string, ty
     { key: 'SUPPORT',       label: 'Help',      icon: 'help',                   type: TYPE_URL.SELF,        status: "active"                                                },
     { key: 'FEEDBACK',      label: 'Feedback',  icon: 'lightbulb',              type: TYPE_URL.BLANK,       status: "active", src: 'https://feedback.tiledesk.com/feedback' },
     { key: 'CHANGELOG',     label: 'WhatsNew',  icon: 'local_fire_department',  type: TYPE_URL.BLANK,       status: "active", src:'https://feedback.tiledesk.com/changelog' },
-    // { key: 'GITHUB', label: 'GitHubRepo', icon: 'assets/images/github-mark.svg', type: TYPE_URL.BLANK, status: "active", src: 'https://github.com/Tiledesk'}
+    // { key: 'GITHUB', label: 'GitHubRepo', icon: 'assets/images/github-mark.svg', type: TYPE_URL.BLANK, status: "active", src: 'https://github.com/Vertify'}
 ]
 
 export var SHARE_MENU_ITEMS: Array<{ key: string, label: string, icon: string, type: TYPE_URL, src?: string}> = [
@@ -41,7 +41,7 @@ export var SUPPORT_OPTIONS: { [key: string]: Array<{ key: string, label: string,
         { key: 'HELP_CENTER',   label: 'HelpCenter',    icon: 'help',                           type: TYPE_URL.BLANK ,  status:"active",    src: 'https://gethelp.tiledesk.com/'},
         { key: 'ROAD_MAP',      label: 'RoadMap',       icon: 'checklist',                      type: TYPE_URL.BLANK,   status:"active",    src: 'https://feedback.tiledesk.com/roadmap'},
         { key: 'SYSTEM_STATUS', label: 'SystemStatus',  icon: 'health_and_safety',              type: TYPE_URL.BLANK,   status:"active",    src: 'https://tiledesk.statuspage.io/'}, //'https://tiledesk.instatus.com/'},
-        { key: 'GITHUB',        label: 'GitHubRepo',    icon: 'assets/img/github-mark.svg',     type: TYPE_URL.BLANK,   status:"active",    src: 'https://github.com/Tiledesk'}
+        { key: 'GITHUB',        label: 'GitHubRepo',    icon: 'assets/img/github-mark.svg',     type: TYPE_URL.BLANK,   status:"active",    src: 'https://github.com/Vertify'}
     ],
     "CONTACT_US": [
         { key: 'EMAIL',   label: 'SendUsEmail',         icon: 'mail',                           type: TYPE_URL.BLANK ,  status:"active",    src: 'mailto:support@tiledesk.com', description:"support@tiledesk.com"},

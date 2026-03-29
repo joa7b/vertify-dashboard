@@ -1,6 +1,6 @@
 // @import url("https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap");
 @import "./src/assets/sass/md/_variables.scss";
-$color-pro-plan: #3ea9f5;
+$color-pro-plan: #8234e6;
 
 // #9c27b0;
 $color-enterprise-plan: #6772e5;
@@ -207,11 +207,11 @@ button.close {
 
 // .btn-only-icon:hover {
 //     // border-color: #5292e9;
-//     border-color: #3EA9F5;
+//     border-color: #8234e6;
 
 //     .btn-icon {
 //         // color: #5292e9
-//         color: #3EA9F5
+//         color: #8234e6
 //     }
 // }
 
@@ -294,7 +294,7 @@ label.price {
   border-width: 4px;
   line-height: 1.5;
   font-size: 60px;
-  color: #f0806f;
+  color: #8234e6;
   border-image: linear-gradient(to left,
       rgba(255, 255, 255, 1) 1%,
       rgba(211, 215, 224, 1) 50%,
@@ -310,7 +310,7 @@ li {
   padding-left: 1.3em;
   font-size: 20px;
   padding-bottom: 15px;
-  // color:#3EA9F5;
+  // color:#8234e6;
   font-weight: 300;
 }
 
@@ -1043,7 +1043,7 @@ li:before {
 
 .pricing-card-most-popular {
   position: relative;
-  border: 2px solid #f0806f;
+  border: 2px solid #8234e6;
   overflow: hidden;
 }
 
@@ -1059,7 +1059,7 @@ li:before {
   top: 4px;
   transform-origin: 50% 50%;
   transform: translate(20px, 20px) rotate(45deg);
-  background: #f0806f;
+  background: #8234e6;
   z-index: 1050;
   font-weight: 500;
   color: #fff;
@@ -1293,7 +1293,7 @@ li:before {
   -webkit-box-pack: center;
   justify-content: center;
   // background-color: rgba(240, 128, 111, .2);
-  background-color: #f0806f;
+  background-color: #8234e6;
   flex-shrink: 0;
 }
 
@@ -1305,7 +1305,7 @@ li:before {
 
 .pricing-card-feature-ckeck--icon {
   fill: #fff;
-  // color: #f0806f;
+  // color: #8234e6;
 }
 
 // css-1nrqn2o 
@@ -1516,7 +1516,7 @@ li:before {
 }
 
 .upgrade--plan-btn {
-  background: #f0806f !important;
+  background: #8234e6 !important;
   padding: 9px 40px !important;
 }
 

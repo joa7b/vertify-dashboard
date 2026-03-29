@@ -1262,12 +1262,12 @@ export class BotCreateComponent extends PricingBaseComponent implements OnInit {
   // -----------------------------------------------------------------------
   // Dialogflow bot doc link
   // -----------------------------------------------------------------------
-  openDeveloperTiledeskGenerateDFCredentialFile() {
+  openDeveloperVertifyGenerateDFCredentialFile() {
     const url = 'https://developer.tiledesk.com/external-chatbot/build-your-own-dialogflow-connnector/generate-dialgoflow-google-credentials-file';
     window.open(url, '_blank');
   }
 
-  openDocsTiledeskDialogflowConnector() {
+  openDocsVertifyDialogflowConnector() {
 
     const url = URL_microlanguage_for_dialogflow_images_videos
     window.open(url, '_blank');

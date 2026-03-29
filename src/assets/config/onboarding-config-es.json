@@ -8,7 +8,7 @@
       },
       "questions": [
         {
-          "title": "¿Cuál es su objetivo principal con Tiledesk?",
+          "title": "¿Cuál es su objetivo principal con Vertify?",
           "type": "button",
           "attribute_name": "use_case",
           "buttons": [

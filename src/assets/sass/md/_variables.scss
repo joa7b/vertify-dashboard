@@ -31,26 +31,24 @@ $gray-color:  #999999 !default;
 // $brand-primary: $purple !default;
 
 // --------------------------------------------------------
-// BRAND TILEDESK
+// BRAND VERTIFY
 // --------------------------------------------------------
-// Buttons & Tabs color 
-$brand-primary: #3ea9f5 !default;
-// $brand-primary: #0f4c81 !default; // Classic Blue 
+// Buttons & Tabs color
+$brand-primary: #8234e6 !default;
 
+// text color used in the home page and for the card "add project" (in recent projects page)
+$brand-secodary: #e7773d !default;
 
-// text color used in the home page and for the card "add project" (in recent projects page) 
-$brand-secodary:#f0806f !default;
+// Buttons in pages Signin, Signup and Forgot password
+$brand-auth-pages-buttons-color: #8234e6;
 
-// Buttons in pages Signin, Signup and Forgot password 
-$brand-auth-pages-buttons-color: #f0806f; 
-
-// Recent projects page background 
-$brand-recent-project-bckgrnd: #f0806f;
+// Recent projects page background
+$brand-recent-project-bckgrnd: #8234e6;
 $brand-recent-project-text: #ffffff;
 
-// Sidebar section under the user avatar 
-$brand-sidebar-bckgrnd-bottom-section: #2d323e !default;
-$brand-sidebar-active-item-bckgrnd: #3ea9f5;
+// Sidebar section under the user avatar
+$brand-sidebar-bckgrnd-bottom-section: #1a1a2e !default;
+$brand-sidebar-active-item-bckgrnd: #8234e6;
 $brand-sidebar-active-item-icon-color: #fff !default;
 $brand-sidebar-active-item-text-color: #fff !default;
 $brand-sidebar-inactive-item-icon-color: #a9afbb !default;
@@ -169,7 +167,7 @@ $gray-lighter:           lighten($gray-base, 93.5%) !default; // #eee
 $brand-primary:         darken(#428bca, 6.5%) !default; // #337ab7
 $brand-success:         #5cb85c !default;
 $brand-info:            #5bc0de !default;
-$brand-tdblu:           #3ea9f5 !default;
+$brand-tdblu:           #8234e6 !default;
 $brand-deepred:         #C52C24 !default;
 $brand-warning:         #f0ad4e !default;
 $brand-danger:          #d9534f !default;

@@ -36,7 +36,7 @@
           ]
         },
         {
-          "title": "Comment avez-vous découvert Tiledesk ?",
+          "title": "Comment avez-vous découvert Vertify ?",
           "type": "select",
           "attribute_name": "acquisition_source",
           "labels": {
@@ -61,7 +61,7 @@
       },
       "questions": [
         {
-          "title": "Quel est votre objectif principal avec Tiledesk ?",
+          "title": "Quel est votre objectif principal avec Vertify ?",
           "type": "button",
           "attribute_name": "use_case",
           "buttons": [

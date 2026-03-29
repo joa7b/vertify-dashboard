@@ -166,6 +166,12 @@
                                     (onDeleteIntegration)=integrationDeletedEvent($event)>
                                 </qapla-integration>
 
+                                <evolution-api-integration *ngIf="integrationSelectedName === INT_KEYS.EVOLUTION_API"
+                                    [integration]="selectedIntegration"
+                                    (onUpdateIntegration)=integrationUpdateEvent($event)
+                                    (onDeleteIntegration)=integrationDeletedEvent($event)>
+                                </evolution-api-integration>
+
                                 <ext-integration *ngIf="integrationSelectedType === 'external'"
                                     [integration]="selectedIntegration"
                                     [renderUrl]="renderUrl"

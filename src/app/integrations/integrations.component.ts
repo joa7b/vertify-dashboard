@@ -1,7 +1,7 @@
 import { Component, isDevMode, OnDestroy, OnInit } from '@angular/core';
 import { AuthService } from 'app/core/auth.service';
 import { IntegrationService } from 'app/services/integration.service';
-import { APPS_TITLE, BrevoIntegration, N8nIntegration, CATEGORIES_LIST, CustomerioIntegration, HubspotIntegration, INTEGRATIONS_CATEGORIES, INTEGRATIONS_KEYS, INTEGRATION_LIST_ARRAY, MakeIntegration, OpenaiIntegration, QaplaIntegration, INTEGRATION_LIST_ARRAY_CLONE, GoogleIntegration, AnthropicIntegration, GroqIntegration, CohereIntegration, DeepseekIntegration, OllamaIntegration, McpIntegration, vLLMIntegration} from './utils'; // , DeepseekIntegration
+import { APPS_TITLE, BrevoIntegration, N8nIntegration, CATEGORIES_LIST, CustomerioIntegration, HubspotIntegration, INTEGRATIONS_CATEGORIES, INTEGRATIONS_KEYS, INTEGRATION_LIST_ARRAY, MakeIntegration, OpenaiIntegration, QaplaIntegration, INTEGRATION_LIST_ARRAY_CLONE, GoogleIntegration, AnthropicIntegration, GroqIntegration, CohereIntegration, DeepseekIntegration, OllamaIntegration, McpIntegration, vLLMIntegration, EvolutionApiIntegration} from './utils'; // , DeepseekIntegration
 import { LoggerService } from 'app/services/logger/logger.service';
 import { NotifyService } from 'app/core/notify.service';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -440,17 +440,20 @@ export class IntegrationsComponent implements OnInit, OnDestroy {
       }
       this.logger.log("[INTEGRATIONS]- onIntegrationSelect integration.category", integration.category, ' INTEGRATIONS_CATEGORIES.CHANNEL ', INTEGRATIONS_CATEGORIES.CHANNEL)
       if (integration && integration.category === INTEGRATIONS_CATEGORIES.CHANNEL) {
-        this.logger.log("[INTEGRATIONS]- OLLa ")
-        // this.integrationSelectedName = "external";
-
-        this.integrationSelectedType = "external";
-        this.showInIframe = true;
-        this.logger.log("[INTEGRATIONS]- onIntegrationSelect integrationSelectedType", this.integrationSelectedType, ' showInIframe ', this.showInIframe)
+        this.logger.log("[INTEGRATIONS]- CHANNEL integration")
         this.logger.log("[INTEGRATIONS]- availableApps ", this.availableApps)
         let app = this.availableApps.find(a => a.channel === integration.key);
         this.logger.log("[INTEGRATIONS]- app ", app)
 
-        this.renderUrl = app.runURL;
+        if (app && app.runURL) {
+          this.integrationSelectedType = "external";
+          this.showInIframe = true;
+          this.renderUrl = app.runURL;
+          this.logger.log("[INTEGRATIONS]- onIntegrationSelect integrationSelectedType", this.integrationSelectedType, ' showInIframe ', this.showInIframe)
+        } else {
+          // Channel integration with own component (e.g. Evolution API) — not managed via ext-integration iframe
+          this.showInIframe = false;
+        }
       } else {
         this.showInIframe = false;
       }
@@ -677,6 +680,9 @@ export class IntegrationsComponent implements OnInit, OnDestroy {
     if (key === INTEGRATIONS_KEYS.N8N) {
       return new N8nIntegration();
     }
+    if (key === INTEGRATIONS_KEYS.EVOLUTION_API) {
+      return new EvolutionApiIntegration();
+    }
   }
 
 
@@ -841,11 +847,14 @@ export class IntegrationsComponent implements OnInit, OnDestroy {
   }
 
   checkPlan(integration, integration_plan) {
-    // this.logger.log("INTEGRATIONS_KEYS checkPlan integration: " , integration);
-    // this.logger.log("INTEGRATIONS_KEYS checkPlan profile_name: " + this.profile_name + " integration_plan: " + integration_plan);
     this.logger.log("INTEGRATIONS_KEYS checkPlan isVisiblePAY: " + this.getPayValue() + " integration_plan: " + integration_plan);
 
     return new Promise((resolve, reject) => {
+      // Superadmin bypasses all plan restrictions
+      if (this.user && this.user.role === 'admin') {
+        resolve(true);
+        return;
+      }
       // A = 'Growth',
       // B = 'Scale',
       // C = 'Plus',

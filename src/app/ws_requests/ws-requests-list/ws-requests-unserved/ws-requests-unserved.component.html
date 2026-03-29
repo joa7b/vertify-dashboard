@@ -496,7 +496,7 @@
                   <span *ngIf="request?.channel?.name === CHANNELS_NAME.FORM"> Form </span>
                   <span *ngIf="request?.channel?.name === CHANNELS_NAME.TELEGRAM"> Telegram </span>
                   <span *ngIf="request?.channel?.name === CHANNELS_NAME.MESSANGER">Facebook Messenger </span>
-                  <span *ngIf="request?.channel?.name === CHANNELS_NAME.WHATSAPP"> WhatsApp </span>
+                  <span *ngIf="request?.channel?.name === CHANNELS_NAME.WHATSAPP || request?.channel?.name === CHANNELS_NAME.EVOLUTION"> WhatsApp </span>
                   <span *ngIf="request?.channel?.name === CHANNELS_NAME.VOICE_VXML"> Voice </span>
                   <span *ngIf="request?.channel?.name === CHANNELS_NAME.VOICE_TWILIO"> Voice </span>
                   <span *ngIf="request?.channel?.name === CHANNELS_NAME.SMS_TWILIO"> SMS </span>
@@ -722,7 +722,7 @@
                 <!-- ---------------------------------------- -->
                 <!-- Channel - WhatsApp -->
                 <!-- ---------------------------------------- -->
-                <span *ngIf="request?.channel?.name === CHANNELS_NAME.WHATSAPP" class="tool_tip">
+                <span *ngIf="request?.channel?.name === CHANNELS_NAME.WHATSAPP || request?.channel?.name === CHANNELS_NAME.EVOLUTION" class="tool_tip">
 
                   <img style="width: 24px;height: 24px;" src="assets/img/channel_icons/whatsapp-logo_green.svg"
                     class="img-fluid">

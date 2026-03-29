@@ -243,8 +243,14 @@ label {
   // text-align: center;
 }
 
+.logo-at-media-plus-992 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
 .centered img {
-  width: 150px;
+  width: auto;
+  max-width: 240px;
   // border-radius: 50%;
 }
 
@@ -392,7 +398,7 @@ label {
   padding-left: 80px;
   padding-right: 80px;
   text-align: center;
-  color: #f0806f;
+  color: #8234e6;
   font-size: 20px;
   line-height: 29px;
   font-weight: 500;
@@ -516,13 +522,13 @@ label {
   align-items: center;
   padding: 0px;
   border-radius: 5px;
-  border: 1px solid #f0806f;
+  border: 1px solid #8234e6;
   font-size: 16px;
   font-weight: 500;
   font-family: "Poppins", "Roboto", "Arial", sans-serif;
   width: 100%;
   background: #fff;
-  color: #f0806f !important;
+  color: #8234e6 !important;
   margin-bottom: 20px;
   height: 56px;
 }

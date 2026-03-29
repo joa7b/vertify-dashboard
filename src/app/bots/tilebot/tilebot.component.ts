@@ -1579,12 +1579,12 @@ export class TilebotComponent extends BotsBaseComponent implements OnInit {
   // -----------------------------------------------------------------------
   // Dialogflow bot doc link
   // -----------------------------------------------------------------------
-  openDeveloperTiledeskGenerateDFCredentialFile() {
+  openDeveloperVertifyGenerateDFCredentialFile() {
     const url = 'https://developer.tiledesk.com/external-chatbot/build-your-own-dialogflow-connnector/generate-dialgoflow-google-credentials-file';
     window.open(url, '_blank');
   }
 
-  openDocsTiledeskDialogflowConnector() {
+  openDocsVertifyDialogflowConnector() {
     // const url = 'https://docs.tiledesk.com/knowledge-base/microlanguage-for-dialogflow-images-videos/'; // NOT FOUND on gethelp
     const url = URL_microlanguage_for_dialogflow_images_videos // NOT FOUND on gethelp
     window.open(url, '_blank');

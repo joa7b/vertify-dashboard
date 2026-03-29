@@ -75,6 +75,17 @@ export class PricingBaseComponent implements OnInit {
 
   }
 
+  get isSuperAdmin(): boolean {
+    try {
+      const stored = localStorage.getItem('user');
+      if (!stored) return false;
+      const user = JSON.parse(stored);
+      return user && user.role === 'admin';
+    } catch {
+      return false;
+    }
+  }
+
   ngOnInit(): void {
   }
 
@@ -83,6 +94,18 @@ export class PricingBaseComponent implements OnInit {
       (projectProfileData: any) => {
         // console.log('[P-BASE] - GET PROJECT PLAN - RES ', projectProfileData)
         if (projectProfileData) {
+
+          // Superadmin always has full access — override plan data
+          if (this.isSuperAdmin) {
+            projectProfileData = {
+              ...projectProfileData,
+              profile_name: PLAN_NAME.F,
+              profile_type: 'payment',
+              subscription_is_active: true,
+              trial_expired: false,
+            };
+          }
+
           this.projectProfileData = projectProfileData
           this.prjct_id = projectProfileData._id
           // console.log('[P-BASE] - GET PROJECT PROFILE - prjct_id ', this.prjct_id);

@@ -185,14 +185,14 @@ export class BotTypeSelectComponent implements OnInit {
     window.open(url, '_blank');
   }
 
-  openDocsTiledeskCreateABot() {
+  openDocsVertifyCreateABot() {
 
     // const url = 'https://gethelp.tiledesk.com/articles/configure-your-first-chatbot/';
     const url = URL_configure_your_first_chatbot;
     window.open(url, '_blank');
   }
 
-  openDocsTiledeskDialogflowConnector() {
+  openDocsVertifyDialogflowConnector() {
     // const url = 'https://docs.tiledesk.com/knowledge-base/connect-your-dialogflow-agent/'; // NOT FOUND on gethelp
     const url = URL_connect_your_dialogflow_agent
     window.open(url, '_blank');

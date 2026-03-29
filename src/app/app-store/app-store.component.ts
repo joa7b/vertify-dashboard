@@ -716,7 +716,7 @@ export class AppStoreComponent extends PricingBaseComponent implements OnInit, O
     window.open(url, '_blank');
   }
 
-  openDocsTiledeskDialogflowConnector() {
+  openDocsVertifyDialogflowConnector() {
     const url = URL_connect_your_dialogflow_agent
     window.open(url, '_blank');
   }

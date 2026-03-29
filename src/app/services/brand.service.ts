@@ -20,11 +20,10 @@ export class BrandService {
 
   _brand = {
     DASHBOARD: {
-      META_TITLE: "Tiledesk Design Studio",
-      // FAVICON_URL: "https://tiledesk.com/wp-content/uploads/2022/07/tiledesk_v13-300x300.png",
-      FAVICON_URL: "assets/img/logos/favicon.ico",
+      META_TITLE: "Vertify",
+      FAVICON_URL: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/Design+sem+nome.png",
       CUSTOM_COMPANY_HOME_LOGO: false,
-      COMPANY_LOGO_PLANET: "assets/img/logos/tiledesk_planet.svg",
+      COMPANY_LOGO_PLANET: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg",
       "privacy_policy_link_text": "Privacy Policy",
       "privacy_policy_url": "https://www.tiledesk.com/privacy.html",
       "display_terms_and_conditions_link": true,
@@ -45,22 +44,22 @@ export class BrandService {
       "EXTREME_MEASURES": true,
       "SUPPORT_MENU": true,
       // "widget_logo_URL":"https://tiledesk.com/tiledesk-logo-white.png",
-      // "widget_default_footer" :"<a tabindex='-1' target='_blank href='http://www.tiledesk.com/?utm_source=widget'><img src='https://panel.tiledesk.com/v3/dashboard/assets/img/logos/tiledesk-solo_logo_new_gray.svg'/><span> Powered by Tiledesk</span></a>",
+      // "widget_default_footer" :"<a tabindex='-1' target='_blank href='http://www.tiledesk.com/?utm_source=widget'><img src='https://panel.tiledesk.com/v3/dashboard/assets/img/logos/tiledesk-solo_logo_new_gray.svg'/><span> Powered by Vertify</span></a>",
       // "widget_launcher_button_placeholder": "assets/img/logos/custom-launcher-button-placeholder_v2.svg",
       "footer": {
         "display_terms_and_conditions_link": true,
-        "display_star_us_on_github": true,
-        "display_leave_us_a_feedback": true,
-        "display_followus_on_x": true,
-        "followus_on_x_URL": "https://twitter.com/tiledesk",
-        "display_followus_on_fb": true,
-        "followus_on_fb_URL": "https://www.facebook.com/tiledesk",
-        "display_followus_on_in": true,
-        "followus_on_in_URL": "https://www.linkedin.com/company/tiledesk",
-        "display_followus_on_instagram": true,
-        "followus_on_instagram_URL": "https://www.instagram.com/tiledesk/",
-        "display_followus_on_youtube": true,
-        "followus_on_youtube_URL": "https://www.youtube.com/@tiledesk"
+        "display_star_us_on_github": false,
+        "display_leave_us_a_feedback": false,
+        "display_followus_on_x": false,
+        "followus_on_x_URL": "",
+        "display_followus_on_fb": false,
+        "followus_on_fb_URL": "",
+        "display_followus_on_in": false,
+        "followus_on_in_URL": "",
+        "display_followus_on_instagram": false,
+        "followus_on_instagram_URL": "",
+        "display_followus_on_youtube": false,
+        "followus_on_youtube_URL": ""
       },
       "recent_project_page": {
         "company_logo_width": "130px",
@@ -71,37 +70,37 @@ export class BrandService {
         "display_social_proof_container":  true
       },
       "handle_invitation_page": {
-        "company_logo_45x45": "assets/img/logos/tiledesk-solo-logo.png"
+        "company_logo_45x45": "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg"
       },
     },
     WIDGET: {
-      "LOGO_CHAT": "https://tiledesk.com/tiledesk-logo-white.png",
-      "POWERED_BY": "<a tabindex='-1' target='_blank href='https://www.tiledesk.com/?utm_source=widget'><img src='https://panel.tiledesk.com/v3/dashboard/assets/img/logos/tiledesk-solo_logo_new_gray.svg'/><span> Powered by Tiledesk</span></a>"
+      "LOGO_CHAT": "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg",
+      "POWERED_BY": "<a tabindex='-1' target='_blank href='#'><img src='https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg'/><span> Powered by Vertify</span></a>"
     },
     CHAT: {
 
     },
     CDS: {
-      META_TITLE: "Design Studio",
-      FAVICON_URL: "https://tiledesk.com/wp-content/uploads/2022/07/tiledesk_v13-300x300.png",
+      META_TITLE: "Vertify Design Studio",
+      FAVICON_URL: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/Design+sem+nome.png",
       INFO_MENU_ITEMS: [
         { key: 'FEEDBACK', icon: "", src: "", status: "inactive" },
         { key: 'CHANGELOG', icon: "", src: "", status: "inactive" },
       ]
     },
     COMMON: {
-      COMPANY_LOGO: "assets/img/logos/tiledesk_logo.svg",
-      COMPANY_LOGO_NO_TEXT: "assets/img/logos/tiledesk_logo_no_text.svg",
-      BASE_LOGO: "assets/img/logos/tiledesk_logo.svg",
-      BASE_LOGO_NO_TEXT: "assets/img/logos/tiledesk_logo_no_text.svg",
-      COMPANY_NAME: "Tiledesk",
-      BRAND_NAME: "Tiledesk",
-      COMPANY_SITE_NAME: "tiledesk.com",
-      COMPANY_SITE_URL: "https://www.tiledesk.com",
-      CONTACT_US_EMAIL: "support@tiledesk.com",
-      CONTACT_SALES_EMAIL: "sales@tiledesk.com",
-      BRAND_PRIMARY_COLOR: "#f0806f",
-      BRAND_SECONDARY_COLOR: "#f0806f",
+      COMPANY_LOGO: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg",
+      COMPANY_LOGO_NO_TEXT: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg",
+      BASE_LOGO: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg",
+      BASE_LOGO_NO_TEXT: "https://vertify-public-assets.s3.us-east-2.amazonaws.com/logos/1svg.svg",
+      COMPANY_NAME: "Vertify",
+      BRAND_NAME: "Vertify",
+      COMPANY_SITE_NAME: "vertify.com",
+      COMPANY_SITE_URL: "https://www.vertify.com",
+      CONTACT_US_EMAIL: "support@vertify.com",
+      CONTACT_SALES_EMAIL: "sales@vertify.com",
+      BRAND_PRIMARY_COLOR: "#8234e6",
+      BRAND_SECONDARY_COLOR: "#e7773d",
       DOCS: true,
       LOGOUT_ENABLED: true
     }

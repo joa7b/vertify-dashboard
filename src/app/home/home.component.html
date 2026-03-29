@@ -41,8 +41,8 @@
                     </g>
                   </svg>
 
-                  <div *ngIf="!isVisiblePay && !custom_company_home_logo" class="logo-no--text">
-                    <img [src]="companyLogoNoText" class="img-fluid" style="max-width: 35px; height: auto;" />
+                  <div *ngIf="!isVisiblePay && !custom_company_home_logo" class="logo-no--text" style="display:flex; justify-content:center; align-items:center;">
+                    <img [src]="faviconUrl" class="img-fluid" style="max-width: 52px; height: auto;" />
                   </div>
                   <!-- <svg *ngIf="!isVisiblePay && !custom_company_home_logo" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
                     xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 65.2 65.2"
@@ -58,8 +58,8 @@
                     </g>
                   </svg> -->
 
-                  <div *ngIf="!isVisiblePay && custom_company_home_logo">
-                    <img [src]="companyLogoNoText" class="img-fluid" style="max-width: 35px; height: auto;" />
+                  <div *ngIf="!isVisiblePay && custom_company_home_logo" style="display:flex; justify-content:center; align-items:center;">
+                    <img [src]="faviconUrl" class="img-fluid" style="max-width: 52px; height: auto;" />
                   </div>
 
                 </div>

@@ -130,7 +130,7 @@
     <!-- -------------------------------------------------------- -->
     <!--  @ Knowledge Bases  && ARE_NEW_KB == true  && isVisibleKNB-->
     <!-- -------------------------------------------------------- -->
-    <ng-container *ngIf="isTiledeskDomain">
+    <ng-container *ngIf="isVertifyDomain">
       <ng-container *ngIf="USER_ROLE !== 'agent'">
         <div id="bot-anchor-wpr" 
           *ngIf="project" 
@@ -152,7 +152,7 @@
       </ng-container>
     </ng-container> 
 
-    <ng-container *ngIf="!isTiledeskDomain">
+    <ng-container *ngIf="!isVertifyDomain">
       <ng-container *ngIf="USER_ROLE !== 'agent' && isVisibleKNB">
         <div id="bot-anchor-wpr" 
           *ngIf="project" 
@@ -265,10 +265,10 @@
     <!-- ----------------------------- -->
     <!-- Integrations  -->
     <!-- ----------------------------- -->
-    <!-- <ng-container *ngIf="isVisibleINT && USER_ROLE !== 'agent' ">
-        <div id="bot-anchor-wpr" *ngIf="project" routerLinkActive="item-active" 
+    <ng-container *ngIf="isVisibleINT && USER_ROLE !== 'agent' ">
+        <div id="bot-anchor-wpr" *ngIf="project" routerLinkActive="item-active"
           matTooltipClass="sb-mat-tooltip"
-          matTooltip="Integrations"  #tooltip="matTooltip" 
+          matTooltip="Integrations"  #tooltip="matTooltip"
           matTooltipPosition='right' matTooltipHideDelay="100" >
           <a id="bot-anchor" #botbtn class="customAncor" routerLink="project/{{ project._id }}/integrations">
             <span class="bot-icon-wpr">
@@ -279,7 +279,7 @@
             </span>
           </a>
         </div>
-      </ng-container> -->
+      </ng-container>
 
     <!-- ----------------------------- -->
     <!-- WA broadcasts  -->
@@ -530,7 +530,7 @@
 
         <h4 class="modal-title">
           <!-- tiledesk Log Out -->
-          {{ 'NavBar.TiledeskLogOut' | translate: tparams }}
+          {{ 'NavBar.VertifyLogOut' | translate: tparams }}
         </h4>
       </div>
 

@@ -283,7 +283,7 @@ export class SidebarComponent implements OnInit, AfterViewInit {
   currentProjectUser: any;
   isVisibleSupportMenu: boolean;
   company_brand_color: string;
-  isTiledeskDomain = false;
+  isVertifyDomain = false;
 
   constructor(
     private router: Router,
@@ -384,8 +384,9 @@ export class SidebarComponent implements OnInit, AfterViewInit {
     // For test in local host
     // const currentDomain = "https://panel.tiledesk.com/v3/dashboard/#/project/63a075485f117f0013541e32/bots/templates/community"
     const currentDomain = window.location.hostname;
-    this.isTiledeskDomain = currentDomain.includes('tiledesk.com');
-    this.logger.log('[SIDEBAR] isTiledeskDomain ', this.isTiledeskDomain)
+    const isKnownCloudDomain = (d: string) => d.includes('tiledesk.com') || d.includes('vertify.com') || d.includes('imagicle.cloud');
+    this.isVertifyDomain = isKnownCloudDomain(currentDomain);
+    this.logger.log('[SIDEBAR] isVertifyDomain ', this.isVertifyDomain)
 
     const href = window.location.href;
 
@@ -395,15 +396,15 @@ export class SidebarComponent implements OnInit, AfterViewInit {
     const dshbrdBaseUrl = hrefArray[0]
 
     this.logger.log('[SIDEBAR] dshbrdBaseUrl ', dshbrdBaseUrl)
-    this.logger.log('[SIDEBAR]  dshbrdBaseUrl includes tiledesk.com', dshbrdBaseUrl.includes('tiledesk.com'));
+    this.logger.log('[SIDEBAR]  dshbrdBaseUrl isKnownCloudDomain', isKnownCloudDomain(dshbrdBaseUrl));
 
-    if (dshbrdBaseUrl.includes('tiledesk.com')) {
+    if (isKnownCloudDomain(dshbrdBaseUrl)) {
       this.areVisibleChatbot = true;
       this.isVisibleKNB = true;
       // this.listenToKbVersion() // no more used
     }
 
-    if (!dshbrdBaseUrl.includes('tiledesk.com')) {
+    if (!isKnownCloudDomain(dshbrdBaseUrl)) {
       this.getProjectPlan()
 
       // FOR KB MOVED HERE FROM BOTS-SIDEBAR
@@ -2210,7 +2211,7 @@ export class SidebarComponent implements OnInit, AfterViewInit {
     }
     // let baseUrl = this.CHAT_BASE_URL + '#/conversation-detail/'
     // let url = baseUrl
-    // const myWindow = window.open(url, '_self', 'Tiledesk - Open Source Live Chat');
+    // const myWindow = window.open(url, '_self', 'Vertify - Open Source Live Chat');
     // myWindow.focus();
 
 
@@ -2221,14 +2222,14 @@ export class SidebarComponent implements OnInit, AfterViewInit {
     //     if (+chatTabCount > 0) {
     //         this.logger.log('[SIDEBAR] openChat chatTabCount > 0 ')
 
-    //         this.openWindow('Tiledesk - Open Source Live Chat', url + '?conversation_detail');
-    //         // this.focusWin('Tiledesk - Open Source Live Chat')
-    //         // window.open('Tiledesk - Open Source Live Chat', url).focus();
+    //         this.openWindow('Vertify - Open Source Live Chat', url + '?conversation_detail');
+    //         // this.focusWin('Vertify - Open Source Live Chat')
+    //         // window.open('Vertify - Open Source Live Chat', url).focus();
     //     } else if (chatTabCount && +chatTabCount === 0) {
-    //         this.openWindow('Tiledesk - Open Source Live Chat', url);
+    //         this.openWindow('Vertify - Open Source Live Chat', url);
     //     }
     // } else {
-    //     this.openWindow('Tiledesk - Open Source Live Chat', url);
+    //     this.openWindow('Vertify - Open Source Live Chat', url);
     // }
     // this.redirectToPricing(this.currentProjectUser)
   }

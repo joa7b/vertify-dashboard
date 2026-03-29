@@ -351,7 +351,7 @@ export class NotificationMessageComponent extends PricingBaseComponent implement
   // ----------------------------------------
   goToWidgetPage() {
     this.router.navigate(['project/' + this.projectId + '/widget']);
-    this.notify.closeModalInstallTiledeskModal()
+    this.notify.closeModalInstallVertifyModal()
   }
 
 

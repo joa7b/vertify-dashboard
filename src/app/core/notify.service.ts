@@ -49,7 +49,7 @@ export class NotifyService {
 
   viewCancelSubscriptionModal = 'none';
   displayDataExportNotAvailable = 'none';
-  displayInstallTiledeskModal = 'none';
+  displayInstallVertifyModal = 'none';
 
   displaySuccessCheckModal = 'none';
   successCheckModalTitleText: string;
@@ -378,14 +378,14 @@ export class NotifyService {
   }
 
   // -----------------------------------------------
-  // Install Tiledesk Modal
+  // Install Vertify Modal
   // -----------------------------------------------
-  presentModalInstallTiledeskModal() {
-    this.displayInstallTiledeskModal = 'block';
+  presentModalInstallVertifyModal() {
+    this.displayInstallVertifyModal = 'block';
   }
 
-  closeModalInstallTiledeskModal() {
-    this.displayInstallTiledeskModal = 'none';
+  closeModalInstallVertifyModal() {
+    this.displayInstallVertifyModal = 'none';
   }
 
   // -----------------------------------------------

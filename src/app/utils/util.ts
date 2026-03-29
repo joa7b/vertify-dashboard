@@ -386,7 +386,7 @@ export const featuresPlanC = [
     'Dialogflow connector',
     'Rasa connector',
     'SMTP Settings',
-    'Support to host Tiledesk on your Infrastructure',
+    'Support to host Vertify on your Infrastructure',
     'Premium Customer Support',
 ]
 
@@ -612,7 +612,7 @@ export const featuresPlanF = [
     'Connector with 3rd party AI',
     'Automations Log',
     'SMTP Settings',
-    'Support to host Tiledesk on your Infrastructure',
+    'Support to host Vertify on your Infrastructure',
     'Premium Customer Support',
 ]
 
@@ -981,6 +981,7 @@ export const CHANNELS_NAME = {
     TELEGRAM: 'telegram',
     MESSANGER: 'messenger',
     WHATSAPP: 'whatsapp',
+    EVOLUTION: 'evolution',
     VOICE_VXML: 'voice-vxml',
     VOICE_TWILIO: 'voice_twilio',
     SMS_TWILIO: 'sms-twilio',
@@ -993,6 +994,7 @@ export const CHANNELS = [
     { id: CHANNELS_NAME.TELEGRAM, name: 'Telegram' },
     { id: CHANNELS_NAME.MESSANGER, name: 'Facebook Messenger' },
     { id: CHANNELS_NAME.WHATSAPP, name: 'WhatsApp' },
+    { id: CHANNELS_NAME.EVOLUTION, name: 'WhatsApp' },
     { id: CHANNELS_NAME.VOICE_VXML, name: 'Voice' },
     { id: CHANNELS_NAME.VOICE_TWILIO, name: 'Voice' },
     { id: CHANNELS_NAME.SMS_TWILIO, name: 'SMS' },

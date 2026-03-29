@@ -765,7 +765,7 @@
 
         <h4 class="modal-title">
           <!-- tiledesk Log Out -->
-          {{ 'NavBar.TiledeskLogOut' | translate: tparams }}
+          {{ 'NavBar.VertifyLogOut' | translate: tparams }}
         </h4>
       </div>
 
@@ -804,14 +804,14 @@
 =================================================================================== 
 ===================== INSTALL TILEDESK TO START CHATTING MODAL ==================== 
 =================================================================================== -->
-<div class="modal" tabindex="-1" role="dialog" [ngStyle]="{'display':notify.displayInstallTiledeskModal}"
+<div class="modal" tabindex="-1" role="dialog" [ngStyle]="{'display':notify.displayInstallVertifyModal}"
   style="background-color: rgba(90,90,90,0.9);">
   <div class="modal-dialog" role="document">
     <div class="modal-content" style="border-top-left-radius:6px; border-top-right-radius:6px">
       <!-- background-image: url(assets/img/error_outiline_icon.svg);background-size: contain;background-repeat: no-repeat; -->
       <div class="modal-header" style="padding:16px!important; border-bottom:none!important; ">
 
-        <button type="button" class="close" aria-label="Close" (click)="notify.closeModalInstallTiledeskModal()"
+        <button type="button" class="close" aria-label="Close" (click)="notify.closeModalInstallVertifyModal()"
           style="position: absolute; right: 14px;">
           <span aria-hidden="true">
             <svg class="tide-icon " width="24" height="24" viewBox="0 0 24 24">
@@ -825,7 +825,7 @@
         <h2 class="modal-title"
           style="color: #262f3c; text-align: center; font-family: 'Poppins','Roboto', 'Arial', sans-serif; margin-top: 20px; font-size:28px">
           <span style="vertical-align: middle;">
-            {{ 'InstallTiledesk' | translate }}
+            {{ 'InstallVertify' | translate }}
           </span>
         </h2>
       </div>
@@ -837,7 +837,7 @@
           <div class="col-sm-12">
             <!-- margin-top: 8px; margin-bottom: 8px, -->
             <h3 style="text-align: center;  color: #8894ab; font-size: 22px;  margin-bottom: 20px">
-              {{ 'InstallTiledeskNowAndStartChatting' | translate: tparams }}
+              {{ 'InstallVertifyNowAndStartChatting' | translate: tparams }}
 
             </h3>
           </div>
@@ -911,7 +911,7 @@
       <div class="modal-footer"
         style="margin-top: 0px; background-color: #fff; border-top:none; border-bottom-left-radius:6px; border-bottom-right-radius:6px">
         <div style="text-align: center; margin-bottom: 25px;">
-          <button class="btn btn-default" type="button" (click)="notify.closeModalInstallTiledeskModal()">
+          <button class="btn btn-default" type="button" (click)="notify.closeModalInstallVertifyModal()">
             {{ "Close" | translate }}
           </button>
 

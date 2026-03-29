@@ -15,5 +15,6 @@ export interface User {
   password?: string;
   emailverified?: boolean;
   id_user?: string;
+  role?: string;
 }
 
