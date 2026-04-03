@@ -234,21 +234,13 @@ export class AppComponent implements OnInit, AfterViewInit, OnDestroy {
 
         this.logger.log('[APP-COMPONENT] !!! =========== HELLO APP.COMP (constructor) ===========')
 
-        translate.setDefaultLang('en');
+        translate.setDefaultLang('pt');
 
-        const browserLang = this.translate.getBrowserLang();
-        // this.logger.log('[APP-COMPONENT] browserLang ', browserLang)
         if (this.auth.user_bs && this.auth.user_bs.value) {
             this.logger.log('[APP-COMPONENT] this.auth.user_bs.value._id ', this.auth.user_bs.value._id)
             const stored_preferred_lang = localStorage.getItem(this.auth.user_bs.value._id + '_lang')
             this.logger.log('[APP-COMPONENT] stored_preferred_lang', stored_preferred_lang)
-            // this.logger.log('[APP-COMPONENT] !!! ===== HELLO APP.COMP ===== BRS LANG ', browserLang)
-            let dshbrd_lang = ''
-            if (browserLang && !stored_preferred_lang) {
-                dshbrd_lang = browserLang
-            } else if (browserLang && stored_preferred_lang) {
-                dshbrd_lang = stored_preferred_lang
-            }
+            const dshbrd_lang = stored_preferred_lang || 'pt';
 
             this.translate.use(dshbrd_lang);
 

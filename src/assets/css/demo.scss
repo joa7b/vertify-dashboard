@@ -709,8 +709,7 @@ my-app .main-panel .main-content .card {
 
 .btn-tdblu-no-boxshadow:hover {
   box-shadow: unset !important;
-  // background: var(--primary-btn-hover-background) !important;
-  background: var(--blue-40) !important;
+  background: var(--dark-40) !important;
 
 }
 
@@ -833,7 +832,7 @@ my-app .main-panel .main-content .card {
 
 .btn-blu-round:hover {
   box-shadow: unset !important;
-  background: var(--blue-40) !important;
+  background: var(--dark-40) !important;
 }
 
 
