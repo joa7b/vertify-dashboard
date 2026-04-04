@@ -28,10 +28,10 @@
 
         <div *ngIf="!showSpinner" class="title-container">
             <div *ngIf="chatbots?.length > 0" class="home-cds-section-title">
-                Your current Flow
+                {{ 'HomePage.FlowsCurrentFlow' | translate }}
             </div>
             <div *ngIf="chatbots?.length === 0" class="home-cds-section-title">
-                You don't have any Flows yet
+                {{ 'HomePage.FlowsNoFlowsYet' | translate }}
             </div>
             <!-- <div *ngIf="chatbots?.length > 0" class="home-cds-section-subtitle">
                 Open the Studio to start editing your chatbot
@@ -46,10 +46,10 @@
         <button id="home--cds-btn" class="btn btn-tdblu-no-boxshadow" (click)="goToBotProfile()">
             <div class="home-cds-btn-content">
                 <div class="home-cds-btn-text" *ngIf="chatbots?.length > 0">
-                    Edit <b> {{ chatbotName }} </b>
+                    {{ 'Edit' | translate }} <b> {{ chatbotName }} </b>
                 </div>
                 <div class="home-cds-btn-text" *ngIf="chatbots?.length === 0">
-                    Create your first Flow
+                    {{ 'HomePage.FlowsCreateFirst' | translate }}
                 </div>
                 <!-- <div class="home-cds-btn-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px"
@@ -105,15 +105,14 @@
             <div class="title-container">
                 <!-- *ngIf="chatbotsUsingNamespace?.length > 0"  -->
                 <div class="home-cds-section-title">
-
-                    Your current Knowledge Base
+                    {{ 'HomePage.KBCurrentKB' | translate }}
                 </div>
                 <!-- <div *ngIf="namespaces?.length === 0" class="home-cds-section-title">
                     No assistant has been created yet for {{ kbNameSpaceName }}  knowledge base
                 </div> -->
                 <!-- *ngIf="namespaces?.length > 0" -->
                 <div class="home-cds-section-subtitle">
-                    Open <b> {{ kbNameSpaceName }}</b> in the Knowledge Base page to manage its contents
+                    {{ 'HomePage.KBOpenToManagePrefix' | translate }} <b> {{ kbNameSpaceName }}</b> {{ 'HomePage.KBOpenToManageSuffix' | translate }}
                 </div>
             </div>
 
@@ -123,12 +122,12 @@
             <!-- chatbotsUsingNamespace?.length > 0 -->
             <button *ngIf="displayKbManageContent" id="home--cds-btn" class="btn  btn-tdblu-no-boxshadow"
                 (click)="goToKBPage()">
-                Manage contents
+                {{ 'HomePage.KBManageContents' | translate }}
             </button>
             <!-- chatbotsUsingNamespace?.length === 0 -->
             <button *ngIf="!displayKbManageContent" id="home--cds-btn" class="btn btn-tdblu-no-boxshadow"
                 (click)="createChatbotfromKbOfficialResponderTemplate()">
-                Create your Assistant
+                {{ 'HomePage.KBCreateAssistant' | translate }}
             </button>
         </div>
 

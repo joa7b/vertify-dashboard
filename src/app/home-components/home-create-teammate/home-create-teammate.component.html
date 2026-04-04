@@ -2,18 +2,18 @@
     <div class="home-block-header-wpr">
         <div class="home-block-header">
             <div class="home-block-title"  *ngIf="displayInviteTeammateBtn">
-                <span *ngIf="USER_ROLE !=='agent' && countOfInvitedTeammates === 0">Invite Teammates </span>
+                <span *ngIf="USER_ROLE !=='agent' && countOfInvitedTeammates === 0">{{ 'HomePage.InviteTeammatesTitle' | translate }}</span>
                 <span *ngIf="USER_ROLE !=='agent' && countOfInvitedTeammates === 1">
-                    Kudos! You've invited {{countOfInvitedTeammates}} teammate. Keep striving for greatness!
+                    {{ 'HomePage.KudosInvitedOne' | translate:{count: countOfInvitedTeammates} }}
                 </span>
                 <span *ngIf="USER_ROLE !=='agent' && countOfInvitedTeammates > 1">
-                    Kudos! You've invited {{countOfInvitedTeammates}} teammates. Keep striving for greatness!
+                    {{ 'HomePage.KudosInvitedMany' | translate:{count: countOfInvitedTeammates} }}
                 </span>
-                <span *ngIf="USER_ROLE ==='agent'">Teammates </span>
+                <span *ngIf="USER_ROLE ==='agent'">{{ 'Teammates' | translate }}</span>
             </div>
 
             <div class="home-block-title"  *ngIf="!displayInviteTeammateBtn">
-                Teammates
+                {{ 'Teammates' | translate }}
             </div>
 
         </div>
@@ -179,7 +179,7 @@
     <div class="ct-home-block-description-and-menu-btn-wpr">
 
         <div *ngIf="USER_ROLE !== 'agent' && displayInviteTeammateBtn === true" class="home-block-description" style="padding-right: 55px;">
-            Bring your team on board for collaborative automation and customer interactions
+            {{ 'HomePage.BringYourTeamOnBoard' | translate }}
         </div>
 
         <div *ngIf="USER_ROLE !== 'agent' && areActivePay" class="temmates-redeemed">
@@ -191,12 +191,12 @@
                 matTooltipHideDelay="100" 
                 (click)="goToTeammates()"
                 [ngStyle]="{'color': countOfPendingInvites + projectUsersLength > seatsLimit ? '#f44336' : 'var(--blue-20)'}">
-                    {{countOfPendingInvites + projectUsersLength}} seats redeemed
+                    {{countOfPendingInvites + projectUsersLength}} {{ 'SeatsRedeemed' | translate }}
                 <span class="pending--invitation" *ngIf="countOfPendingInvites > 0">
-                    ({{ countOfPendingInvites }} pending )
+                    ({{ countOfPendingInvites }} {{ 'Pending' | translate }} )
                 </span>
             </span>
-           <span *ngIf="areActivePay"> of {{ seatsLimit }} available for the {{prjct_profile_name}}. </span> 
+           <span *ngIf="areActivePay"> {{ 'HomePage.SeatsAvailableFor' | translate:{limit: seatsLimit, plan: prjct_profile_name} }} </span> 
           
            <div *ngIf="(!subscription_is_active && prjct_profile_type === 'payment') && (countOfPendingInvites + projectUsersLength > seatsLimit)"
                     matTooltipClass="h-custom-mat-tooltip"
@@ -259,7 +259,7 @@
             [disabled]="projectUsersLength + countOfPendingInvites >= seatsLimit"
             [ngClass]="{'invite-teammate-btn-disabled': projectUsersLength + countOfPendingInvites >= seatsLimit}"
             (click)="inviteTeammate()">
-                Invite teammate
+                {{ 'HomePage.InviteTeammateBtn' | translate }}
             </button>
            
             <!-- <button *ngIf="displayInviteTeammateBtn" id="home-material-btn" class="mat-focus-indicator mat-flat-button mat-button-base"
